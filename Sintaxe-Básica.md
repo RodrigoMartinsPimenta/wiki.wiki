@@ -69,5 +69,5 @@ ou um * no inicio e outro * no fim (_isto é itálico_, e *isto também*)
 Para criar links 
 
 * Link para um site: [Github](https://github.com)
-* Link para uma secção na mesma página: [Voltar ao inicio](https://github.com)
+* Link para uma secção na mesma página: [Voltar ao inicio](#a-sintaxe-básica-do-markdown)
 
