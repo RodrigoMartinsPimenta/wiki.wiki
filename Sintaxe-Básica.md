@@ -102,9 +102,9 @@ if __name__ == `__main__`;
 
 para "citar" um texto deve-se iniciar a linha com >
 
-> eru uma vez ..
+> era uma vez ..
 > um turma de TI
-> que queria um itervalo
+> que queria um intervalo
 >
-> deixei uma linha em brano
+> deixei uma linha em branco
 > antes desta
