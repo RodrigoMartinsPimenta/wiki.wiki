@@ -1,37 +1,41 @@
-# TPPI
+#LTIC 
+
+## TPPI
 
 ## Info
 
 * 1º ano / 1º Semestre
 * 5 ECTS
 
-## Docente
+#
+
+### Docente
 
 * Nome: AAAA
 * "E-mail": [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
 
-## Objetivos
+### Objetivos
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes á produção e 
 
-publicação de informaçãp
+publicação de informação
 
-# **Programação**
+## **Programação**
 
-## Info
+### Info
 
 * 1º ano / 1º Semestre
 * 5 ECTS
 
-## Docente
+### Docente
 * Nome: BBBB
 * "E-mail": BBBB@ualg.pt
 
-## Objetivos
+### Objetivos
 
 Esta disciplina pretende introduzir os conceitos e tecnologias de programação
 
-# Requisios
+## Requisios
 
 Saber compilar 
 
@@ -44,17 +48,17 @@ printf("ola mundo"); return 1;
 
 # L EEE
 
-# **Matemática**
+##**Matemática**
 
-## Info
+### Info
 
 * 1º ano / 1º Semestre
 * 5 ECTS
 
-## Info
+### Info
 * Nome: CCCC
 * "E-mail": CCCC@ualg.pt
 
-## Objetivos
+### Objetivos
 
 Esta disciplina pretende introduzir os conceitos matemáticos (...)
