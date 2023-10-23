@@ -23,9 +23,15 @@ As listas são criadas utilizando +. -,*
 + item 3
 - item 4
 
+### listas numeradas 
 
+1. batatas
+2. bolos 
+3. alfaces
 
-
+1. polvo
+1. choco
+1. lulas
 
 
 
