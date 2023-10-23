@@ -31,4 +31,4 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:
 
 ---
 
-Voltar para a página da [sintaxe básica]()
+Voltar para a página da [sintaxe básica](https://github.com/RodrigoMartinsPimenta/wiki/wiki/Sintaxe-B%C3%A1sica)
