@@ -97,3 +97,14 @@ Para inserir blocos de código mete-se entre ``` (três)
 if __name__ == `__main__`;
     print("Hello World!") 
 ```
+
+## Citação de um texto 
+
+para "citar" um texto deve-se iniciar a linha com >
+
+> eru uma vez ..
+> um turma de TI
+> que queria um itervalo
+>
+> deixei uma linha em brano
+> antes desta
