@@ -2,7 +2,7 @@
 
 ## TPPI
 
-## Info
+## _Info_
 
 * 1º ano / 1º Semestre
 * 5 ECTS
