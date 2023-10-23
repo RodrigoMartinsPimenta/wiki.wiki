@@ -2,7 +2,7 @@
 isto vai fazer um titule de nível 1...
 
 ## Titulo de nível 2
-usando dois # criamos um titulo de nivel 2
+usando dois # criamos um titulo de nível 2
 
 até um máximo de nível 6 (######)
 
@@ -12,7 +12,7 @@ um linha
 outra linha
 uma terceira linha 
 
-uma quarta linha, seperada com um linha em branco das anteriores 
+uma quarta linha, separada com um linha em branco das anteriores 
 
 ## Listas 
 
@@ -46,7 +46,7 @@ Na pratica utilizam-se símbolos diferentes par níveis diferente
 1. choco
 1. lulas
 
-para criar subnivel 
+para criar subnível 
 
 1. item 1
    1. item 1.1
@@ -56,6 +56,10 @@ para criar subnivel
 ## Realces 
 
 _itálico_ pode ser obtido metendo a palavra / frase pretendida entre um _ no inicio e outro _ no fim, utilizando 
-ou um * no inicio e outro * no fim (_isto é italico_, e *isto também*)
+ou um * no inicio e outro * no fim (_isto é itálico_, e *isto também*)
 
-**NEGRITO**
+**NEGRITO** isto aparece a **negrito** porque está com dois ** no inicio e outros dois ** no fim 
+
+~~texto rasurado~~ está rasurado porque está com dois ~~ no inicio e outros dois ~~ no fim 
+
+´´texto de espaçamento fixo´´ consegue-se metendo dois ´´ no inicio e dois ´´ no fim
