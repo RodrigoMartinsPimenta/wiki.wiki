@@ -63,3 +63,9 @@ ou um * no inicio e outro * no fim (_isto é itálico_, e *isto também*)
 ~~texto rasurado~~ está rasurado porque está com dois ~~ no inicio e outros dois ~~ no fim 
 
 ``texto de espaçamento fixo`` consegue-se metendo dois `` no inicio e dois `` no fim
+
+## Links 
+
+Para criar links 
+
+*[Github](https://github.com)
