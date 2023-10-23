@@ -26,5 +26,5 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:
 > [!IMPORTANT]
 > Uma nota importante
 
-> [!WARINING]
+> [!WARNINING]
 > Uma nota de aviso
