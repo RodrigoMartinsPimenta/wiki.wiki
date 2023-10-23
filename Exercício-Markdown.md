@@ -1,4 +1,4 @@
-#LTIC 
+# LTIC 
 
 ## TPPI
 
@@ -48,7 +48,7 @@ printf("ola mundo"); return 1;
 
 # L EEE
 
-##**Matemática**
+## **Matemática**
 
 ### Info
 
