@@ -42,7 +42,7 @@ printf("ola mundo"); return 1;
 }
 ``` 
 
-# **Programação**
+# **Matemática**
 
 ## Info
 
