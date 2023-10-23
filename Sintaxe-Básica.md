@@ -73,4 +73,5 @@ Para criar links
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)
 * Link para outra página do wiki: [**TODO**]()
 
+Utilizando links de refencia:
 
