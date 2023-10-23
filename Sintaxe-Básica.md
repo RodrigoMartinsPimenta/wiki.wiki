@@ -68,4 +68,6 @@ ou um * no inicio e outro * no fim (_isto é itálico_, e *isto também*)
 
 Para criar links 
 
-*[Github](https://github.com)
+* Link para um site: [Github](https://github.com)
+* Link para uma secção na mesma página: [Github](https://github.com)
+
