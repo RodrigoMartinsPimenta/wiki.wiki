@@ -23,7 +23,7 @@ publicação de informaçãp
 * 1º ano / 1º Semestre
 * 5 ECTS
 
-## Info
+## Docente
 * Nome: BBBB
 * "E-mail": BBBB@ualg.pt
 
