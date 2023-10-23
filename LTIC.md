@@ -8,7 +8,7 @@
 ## Docente
 
 * Nome: AAAA
-* "E-mail": AAAA@ualg.pt
+* "E-mail": [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
 
 ## Objetivos
 
@@ -41,3 +41,18 @@ int main (){
 printf("ola mundo"); return 1;
 }
 ``` 
+
+# **Programação**
+
+## Info
+
+* 1º ano / 1º Semestre
+* 5 ECTS
+
+## Info
+* Nome: CCCC
+* "E-mail": CCCC@ualg.pt
+
+## Objetivos
+
+Esta disciplina pretende introduzir os conceitos matemáticos (...)
