@@ -9,12 +9,12 @@
 
 #
 
-### Docente
+### _Docente_
 
 * Nome: AAAA
 * "E-mail": [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
 
-### Objetivos
+### _Objetivos_
 
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes á produção e 
 
