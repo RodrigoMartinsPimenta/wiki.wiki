@@ -2,7 +2,7 @@
 
 ## Tabelas
 
-Número| Nome | Código Postal | Morada
+Número| Nome | Código Postal | Morada 
 ----: |----: | :-----------: | :-------
 123   | António | 8000 | R. da Praia
 123456| Joaquim | 8100 | Travessa das Férias
@@ -17,3 +17,14 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:
 - [ ] estudar aulas de git
 - [ ] estudar a formatação markdown
 - [x] entregar o TP1
+
+## Alertas (no Github)
+
+> [!Note]
+> Uma nota no documento
+
+> [!IMPORTANT]
+> Uma nota importante
+
+> [!WARINING]
+> Uma nota de aviso
