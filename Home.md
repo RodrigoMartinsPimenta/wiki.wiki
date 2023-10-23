@@ -45,3 +45,17 @@ Na pratica utilizam-se símbolos diferentes par níveis diferente
 1. polvo
 1. choco
 1. lulas
+
+para criar subnivel 
+
+1. item 1
+   1. item 1.1
+   2. item 1.2
+2. item 2
+
+## Realces 
+
+_itálico_ pode ser obtido metendo a palavra / frase pretendida entre um _ no inicio e outro _ no fim, utilizando 
+ou um * no inicio e outro * no fim (_isto é italico_, e *isto também*)
+
+**NEGRITO**
