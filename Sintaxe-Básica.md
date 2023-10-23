@@ -85,8 +85,8 @@ Podem utilizar o [site do Google][google] para obter informação sobre a [Ualg]
 
 Inserir uma imagem é como um link, mas precedido de um ponto de exclamação !
 
-![markdown](
-![image](https://github.com/RodrigoMartinsPimenta/wiki/assets/138775691/6e526d5c-41d0-4613-8b61-b44e709f3eb1)
+
+![markdown](https://github.com/RodrigoMartinsPimenta/wiki/assets/138775691/6e526d5c-41d0-4613-8b61-b44e709f3eb1)
 
 ## Código
 
