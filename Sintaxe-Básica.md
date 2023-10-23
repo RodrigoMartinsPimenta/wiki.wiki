@@ -70,4 +70,6 @@ Para criar links
 
 * Link para um site: [Github](https://github.com)
 * Link para uma secção na mesma página: [Voltar ao inicio](#a-sintaxe-básica-do-markdown)
+* Link para um ficheiro no repositório: [Voltar ao inicio](#a-sintaxe-básica-do-markdown)
+
 
