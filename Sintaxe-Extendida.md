@@ -28,3 +28,7 @@ Utiliza-se os : no inicio e no fim :thumbsup:, ou :smile:
 
 > [!WARNING]
 > Uma nota de aviso
+
+---
+
+Voltar para a página da [sintaxe básica]()
